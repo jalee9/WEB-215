@@ -1,0 +1,10 @@
+{
+  "name": "m1-lab1-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "WEB 215 Module 1 Lab 1 - Instructor Walkthrough Demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
